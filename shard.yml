@@ -1,0 +1,10 @@
+name: ara3891
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Accessible Trip Planner — planner of accessible transport adaptations with steps, estimated costs and priorities (ARA 3891, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3891:
+    main: src/main.cr
